@@ -1,0 +1,3 @@
+-r ./code/agent/requirements.txt
+fastapi
+uvicorn

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RAISA Chatbot (KMITL Science and AI)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- FontAwesome for fallback icons, or use pure SVG inline -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-container">
+                <svg width="40" height="40" viewBox="0 0 100 100">
+                    <path d="M10,80 L40,20 L70,80 Z" fill="#E67E22" />
+                    <path d="M40,20 L90,20 L70,80 Z" fill="#2ECC71" />
+                    <text x="35" y="60" font-family="Inter" font-weight="bold" font-size="12" fill="white">KMITL</text>
+                </svg>
+            </div>
+            <div class="header-actions">
+                <div class="icon-btn">
+                    <i class="fa-solid fa-gear" style="color: #E67E22; font-size: 24px;"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <main class="chat-container" id="chat-container">
+            <!-- Initial Greeting -->
+            <div class="message-wrapper row-bot">
+                <div class="avatar bot-avatar">
+                   <div class="avatar-img-placeholder ro-bot-placeholder">🤖</div>
+                   <div class="avatar-badge">RAISA</div>
+                </div>
+                <div class="message-content">
+                    <div class="sender-name">RAISA</div>
+                    <div class="message-bubble bot-bubble">
+                        Hi! it's RAISA here, RAI chatbot at your service 24/7
+                    </div>
+                </div>
+            </div>
+
+            <div class="message-wrapper row-bot">
+                <div class="avatar bot-avatar invisible-avatar"></div>
+                <div class="message-content">
+                    <div class="message-bubble bot-bubble list-msg">
+                        You may click our Main Menu ☰ below to view our new self-help services such as:<br>
+                        🎓 Academic & Graduation Guide<br>
+                        📊 Credit Analyzer<br>
+                        🛠 Lab & Department Procedures<br>
+                        🏢 Staff & Admin Portal
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Input Area -->
+        <footer class="app-footer">
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars" style="color: #A0522D; font-size: 20px;"></i>
+            </div>
+            <div class="input-wrapper">
+                <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+            </div>
+        </footer>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
