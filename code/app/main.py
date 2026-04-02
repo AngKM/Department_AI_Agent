@@ -32,6 +32,7 @@ except Exception as e:
 app = FastAPI()
 
 app.mount("/static", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "static")), name="static")
+app.mount("/images", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "images")), name="images")
 
 class ChatRequest(BaseModel):
     query: str
